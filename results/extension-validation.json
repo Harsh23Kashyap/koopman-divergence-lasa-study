@@ -1,0 +1,286 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/angle-code-seed0.json": "20e3dfec6a56d8fdd9f948185134d7c3411de0a2e128e82fcff56a2d95773e28",
+  "results/extension/angle-paper-seed0.json": "bdcf1b32e82dde4af1e1592891223a22843e6b99639ae6c53798a7582445562f",
+  "results/extension/c-code-seed0.json": "6a63134ee8fd1d5d41ac0d28f3305179827abc62618ff030dd4c788521fe5e51",
+  "results/extension/c-paper-seed0.json": "db2f0ebd35cfae649b892ae9a2be0441a445c714c37f4913a80cf728fb1f439d",
+  "results/extension/double_bended_line-code-seed0.json": "40543755e8ec56db0df50e84dd77f047307455646e4c07a73f2af5a356095314",
+  "results/extension/double_bended_line-paper-seed0.json": "5207469d2fd4d89de934dc265839970563409cca535fa5bafdd080f475ea51a8",
+  "results/extension/g-code-seed0.json": "1b677254d8621f4b6078e4288efbc760fa906fc47a4234ccaee19249aa64f3d0",
+  "results/extension/g-paper-seed0.json": "3566600168afb08b5d0829e1fc10e56b5a8587403f6973f0aac56f49da3e3971",
+  "results/extension/heee-code-seed0.json": "4ae118762b99af1a94005c606d02e8ef94b043d3c02edc64b7aaada5f7a58448",
+  "results/extension/heee-paper-seed0.json": "706d763090ee90799035ce79c1d407c657d48c15f0c72124acc218d62db5adc2",
+  "results/extension/j-code-seed0.json": "c389ab7296c40ee96cf5e161c2195386482025eba511ddd660bef021ac216220",
+  "results/extension/j-paper-seed0.json": "c26975f7aa2ca2ca59fc8e1be532d9cce89ba1e32326be9e2fb1c5fcc89cfa21",
+  "results/extension/j2-code-seed0.json": "803a5026911be39f55a682353b7646b755721c46214aa6a49f694c2426574e0c",
+  "results/extension/j2-paper-seed0.json": "95bafc65e299f30de2e23216c6210604fc85dbb5f8f0cb5da5515b88d18563f4",
+  "results/extension/khamesh-code-seed0.json": "4149c50cd405940e949e1aed7a566b783fde2556acaf4b27d91050379cce6a00",
+  "results/extension/khamesh-paper-seed0.json": "62d83a609ed3ea476c4ff52c00d1c96b705ba18ccb1ce2fa7a72de3535e39ef7",
+  "results/extension/l-code-seed0.json": "9b3d8c7216458ff041508f706679a3ada21a4a221c247b2afdeec93debb31278",
+  "results/extension/l-paper-seed0.json": "e0598819074c48256a0ad4c01db85507c24b72663bc6fcff017b07c6a9a575de",
+  "results/extension/leaf1-code-seed0.json": "0d8d1513f08ef4710f59b814f0dc9d91c5f49152208e4aac14b11292265b3f04",
+  "results/extension/leaf1-paper-seed0.json": "8f12f4f90ffbc00cfd17aa98539439661abb6f2b9820ba3463f2dbb73968172e",
+  "results/extension/leaf2-code-seed0.json": "9b24e82059f03e6eff59fe01bf69103ee0ea3ebacd0e88e6f044d7eb4e5bfa7d",
+  "results/extension/leaf2-paper-seed0.json": "ca72a7610c75cc69194432205c252abbae00e48be20bb50d1f698abe9678ff8e",
+  "results/extension/line-code-seed0.json": "5f439b706304795386af58349daca22a2eab7aab1b38c48d58e896bb97c8a228",
+  "results/extension/line-paper-seed0.json": "a010fe4d805bf1c074bb5473e8000416e192ba7b91e9db668634a836bc722158",
+  "results/extension/receipts/angle-code-seed0.json.gz": "2b49a61423935775a4d16be6a3fd06fe5ae3ff7c2c3b4c8c354dc171f76d73ef",
+  "results/extension/receipts/angle-paper-seed0.json.gz": "59fb84b39bf8ef2bd675221fdc9147b618c91472b180526e82fc18e50db52608",
+  "results/extension/receipts/c-code-seed0.json.gz": "70249c17a726ad0ff07aa120b2e1f25ac27bbf80432322b5a3b4c5ba958d659f",
+  "results/extension/receipts/c-paper-seed0.json.gz": "f055db77d2a2042e0a3c30aa928a03a5a6a8d83b670f727ec1a1de007703ef10",
+  "results/extension/receipts/double_bended_line-code-seed0.json.gz": "fa515f0c2f3d120deae080f8dad16b54eada8b398baf46fdc1a86a516f8a0a2b",
+  "results/extension/receipts/double_bended_line-paper-seed0.json.gz": "616048f2ab8f14c4d62e74d5b9176db0108944b594cfc97fea9ac464ad11b4e7",
+  "results/extension/receipts/g-code-seed0.json.gz": "e0cdccf4181e2a4f87e169cd1213701179bc17545bf42e5ed66bd20fbde7f558",
+  "results/extension/receipts/g-paper-seed0.json.gz": "e39b4bf88abaca57c54d9067de24f981338433c281bcd9702a492c0343ddcc8d",
+  "results/extension/receipts/heee-code-seed0.json.gz": "57eb6c1e416ca9ea9fea46a8fd052ae3f3f24d170c8302ef0e610e98b38735ba",
+  "results/extension/receipts/heee-paper-seed0.json.gz": "fe94b507d39f4b72c67764e98e0c4c98bb99cc039a878f64b095b96f965552e6",
+  "results/extension/receipts/j-code-seed0.json.gz": "049b31c9680cc28fc79c4068459291b03c73a3344dbbfcc9d634b9dc6721d624",
+  "results/extension/receipts/j-paper-seed0.json.gz": "edac3fdb4642d8fc771a017c9731dc32b50839bd768cf308a2f1889d90a8e7ee",
+  "results/extension/receipts/j2-code-seed0.json.gz": "fca16308302bc573ef3f5296ab14cb721b1d9ed527ee505d6ccbfdb620b13e85",
+  "results/extension/receipts/j2-paper-seed0.json.gz": "3c70bef01f65f9a362fdb133bdadcb6519b0e14c936a386f58ab3df66089884b",
+  "results/extension/receipts/khamesh-code-seed0.json.gz": "9f4b84e4e8aba0b8211bd654094babdc9d94f65c47d06edaef459cb159e26d1d",
+  "results/extension/receipts/khamesh-paper-seed0.json.gz": "68cd0e997da08b6182c355eed9145284f7e01e9d84e8d3347e777a66b5907bbf",
+  "results/extension/receipts/l-code-seed0.json.gz": "c04cbe68694c500c8fd621602379c8f6389fd7797935d736e35c535f0ea6cb79",
+  "results/extension/receipts/l-paper-seed0.json.gz": "8852a8f44d9fc3566ee82cc19c6bc2ce02f918017db8c656edb2f3e4935d66b3",
+  "results/extension/receipts/leaf1-code-seed0.json.gz": "c06aaf1d106316b67260bfde5c692311fe706eb715d1f3178391bf86135e66f4",
+  "results/extension/receipts/leaf1-paper-seed0.json.gz": "c08c4471cc0c3a031032d99fe407348e88cedc611845b63754b55413fc92bfd6",
+  "results/extension/receipts/leaf2-code-seed0.json.gz": "14085fae3c49b90b5f78bdf98580afdf6b5072c1ba9006cef481026b191fa07b",
+  "results/extension/receipts/leaf2-paper-seed0.json.gz": "53e8dc0ba9d205405344e9e5f47dede173950ed2a97a269537fd02c394ffb8d8",
+  "results/extension/receipts/line-code-seed0.json.gz": "adb2b582efe2b3fd03026e14e23e3f7a02ae83780c5015f117885657ced42975",
+  "results/extension/receipts/line-paper-seed0.json.gz": "d73bb0ad1bbe3a6dbeacdaf83c0f1c0c9308e4f10138a66f4224773abff6df9d",
+  "results/extension-endpoint.json": "82e58e47ec00f723c098ccd789c69633869d14be560e32ebe6c9ef7b24b2db77",
+  "results/freeze.json": "88467b30b4ca684e95899d4031dfc77b7d9fdf517d1f8a60ff98d7afb179c7f6",
+  "PROTOCOL.md": "7ddcc2ac22db3154754fe846e9ddff51090af17376d4abb0d5d80135322e0734"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "membership: exactly 24 records, 12 cohort shapes by 2 variants",
+   "ok": true,
+   "detail": "extra [], missing []"
+  },
+  {
+   "name": "membership: no development shape in cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipts: one per record",
+   "ok": true,
+   "detail": "24 receipts for 24 records"
+  },
+  {
+   "name": "identity: record equals last stdout line of its receipt",
+   "ok": true,
+   "detail": "mismatched []"
+  },
+  {
+   "name": "receipts: exit 0, not timed out",
+   "ok": true,
+   "detail": "bad []"
+  },
+  {
+   "name": "labels: shape, variant, seed 0, 225 epochs match file name and receipt command",
+   "ok": true,
+   "detail": "bad []"
+  },
+  {
+   "name": "metric: sea_mean and dtwd_mean equal the mean of 7 per-demo values",
+   "ok": true,
+   "detail": "bad []"
+  },
+  {
+   "name": "endpoint: n_shapes 12, no failed shapes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint: mean d recomputed",
+   "ok": true,
+   "detail": "0.496592 vs 0.496592"
+  },
+  {
+   "name": "endpoint: SD of d recomputed",
+   "ok": true,
+   "detail": "0.393623 vs 0.393623"
+  },
+  {
+   "name": "endpoint: 95% t interval (11 df) recomputed",
+   "ok": true,
+   "detail": "[0.24649579108223957, 0.7466882352275088] vs [0.24649579108223962, 0.7466882352275089]"
+  },
+  {
+   "name": "endpoint: target_met equals lower bound above 0.15",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint: verdict follows PROTOCOL.md inconclusive rule",
+   "ok": true,
+   "detail": "recomputed inconclusive, reasons ['sd']"
+  },
+  {
+   "name": "count: sign count",
+   "ok": true,
+   "detail": "11 of 12 positive"
+  },
+  {
+   "name": "count: mechanism check separated",
+   "ok": true,
+   "detail": "12 of 12"
+  },
+  {
+   "name": "secondary: DTWD log ratio mean and interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "count: shapes with all 7 rollouts within 5 units",
+   "ok": true,
+   "detail": "code 10, paper 0"
+  },
+  {
+   "name": "secondary: mean abs div(F) per variant",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per_shape: same 12 shapes",
+   "ok": true,
+   "detail": "['angle', 'c', 'double_bended_line', 'g', 'heee', 'j', 'j2', 'khamesh', 'l', 'leaf1', 'leaf2', 'line']"
+  },
+  {
+   "name": "per_shape: SEA and log ratios match records by shape name",
+   "ok": true,
+   "detail": "bad []"
+  },
+  {
+   "name": "hashes: all sealed files match results/freeze.json",
+   "ok": true,
+   "detail": "10 of 10 match; changed []"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder per-demo DTWD list in one record",
+   "rejected": true,
+   "failed_checks": [
+    "identity: record equals last stdout line of its receipt"
+   ]
+  },
+  {
+   "name": "change one SEA score by 1%",
+   "rejected": true,
+   "failed_checks": [
+    "identity: record equals last stdout line of its receipt",
+    "endpoint: mean d recomputed",
+    "endpoint: SD of d recomputed",
+    "endpoint: 95% t interval (11 df) recomputed",
+    "per_shape: SEA and log ratios match records by shape name"
+   ]
+  },
+  {
+   "name": "membership: replace a cohort record with the development shape",
+   "rejected": true,
+   "failed_checks": [
+    "membership: exactly 24 records, 12 cohort shapes by 2 variants",
+    "membership: no development shape in cohort",
+    "receipts: one per record",
+    "receipts: exit 0, not timed out",
+    "recompute completed"
+   ]
+  },
+  {
+   "name": "label flip: swap code and paper records for one shape",
+   "rejected": true,
+   "failed_checks": [
+    "identity: record equals last stdout line of its receipt",
+    "endpoint: mean d recomputed",
+    "endpoint: SD of d recomputed",
+    "endpoint: 95% t interval (11 df) recomputed",
+    "count: sign count",
+    "count: mechanism check separated",
+    "secondary: DTWD log ratio mean and interval",
+    "count: shapes with all 7 rollouts within 5 units",
+    "secondary: mean abs div(F) per variant",
+    "per_shape: SEA and log ratios match records by shape name"
+   ]
+  }
+ ],
+ "recomputed": {
+  "per_shape": {
+   "double_bended_line": {
+    "d_sea": 1.1361292094938358,
+    "d_dtwd": 1.6482870112690404
+   },
+   "leaf1": {
+    "d_sea": -0.12586521705160095,
+    "d_dtwd": -0.944426089763142
+   },
+   "leaf2": {
+    "d_sea": 0.9279287076319043,
+    "d_dtwd": 1.5577248674517339
+   },
+   "angle": {
+    "d_sea": 0.25379330292562763,
+    "d_dtwd": 0.48769383457386556
+   },
+   "c": {
+    "d_sea": 0.293477053427322,
+    "d_dtwd": 0.6636029772164079
+   },
+   "g": {
+    "d_sea": 1.0126680973770257,
+    "d_dtwd": 1.417409534427305
+   },
+   "heee": {
+    "d_sea": 0.4860950047289722,
+    "d_dtwd": 1.5093819779713842
+   },
+   "j": {
+    "d_sea": 0.5350655366228414,
+    "d_dtwd": 1.0000105363225553
+   },
+   "j2": {
+    "d_sea": 0.7682496917982584,
+    "d_dtwd": 1.060624973060454
+   },
+   "khamesh": {
+    "d_sea": 0.3277303880497802,
+    "d_dtwd": 0.4615448856676371
+   },
+   "line": {
+    "d_sea": 0.029532613027127518,
+    "d_dtwd": 0.6833369060070172
+   },
+   "l": {
+    "d_sea": 0.31429976982739655,
+    "d_dtwd": 0.5791294035572212
+   }
+  },
+  "primary_endpoint": 0.4965920131548742,
+  "sd_d": 0.3936231568181103,
+  "ci95": [
+   0.24649579108223957,
+   0.7466882352275088
+  ],
+  "positive": 11,
+  "separated": 12,
+  "dtwd_log_ratio_mean": 0.8436934014801233,
+  "dtwd_ci95": [
+   0.39038229624184,
+   1.2970045067184066
+  ],
+  "within5": {
+   "code": 10,
+   "paper": 0
+  },
+  "mean_abs_div": {
+   "code": 1.6124039491017659,
+   "paper": 0.06119086779654026
+  },
+  "verdict": "inconclusive"
+ },
+ "not_recomputed": "per-demo SEA and DTWD values themselves; the rollouts are not stored, so the validator takes the 7 per-demo values per run as raw input"
+}

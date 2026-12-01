@@ -1,0 +1,6 @@
+# Structural numbers only
+2509.09074
+2
+50
+1000
+1.0.0

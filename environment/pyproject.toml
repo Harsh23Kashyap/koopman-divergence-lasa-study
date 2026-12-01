@@ -1,0 +1,16 @@
+[project]
+name = "study-015-env"
+version = "0.1.0"
+requires-python = "==3.11.*"
+dependencies = [
+  "numpy==1.26.4",
+  "scipy==1.14.1",
+  "matplotlib==3.9.4",
+  "torch==2.5.1",
+  "pyLasaDataset==0.1.1",
+  "PyYAML==6.0.2",
+  "pytest==8.3.4",
+]
+
+[tool.uv]
+package = false

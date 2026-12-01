@@ -1,0 +1,20 @@
+{
+ "pairs": [
+  {"name": "light body text on paper", "fg": "#1b1d19", "bg": "#f7f6f0", "kind": "text"},
+  {"name": "light muted text on paper", "fg": "#4f544b", "bg": "#f7f6f0", "kind": "text"},
+  {"name": "light accent text (paper term) on paper", "fg": "#003c00", "bg": "#f7f6f0", "kind": "text"},
+  {"name": "light code-term ink on paper", "fg": "#5e6359", "bg": "#f7f6f0", "kind": "ui"},
+  {"name": "light body text on card", "fg": "#1b1d19", "bg": "#ffffff", "kind": "text"},
+  {"name": "light accent on card", "fg": "#003c00", "bg": "#ffffff", "kind": "text"},
+  {"name": "light button text on accent", "fg": "#ffffff", "bg": "#003c00", "kind": "text"},
+  {"name": "light control border on card", "fg": "#6f7468", "bg": "#ffffff", "kind": "ui"},
+  {"name": "dark body text on paper", "fg": "#e8eae2", "bg": "#121410", "kind": "text"},
+  {"name": "dark muted text on paper", "fg": "#b3b8ab", "bg": "#121410", "kind": "text"},
+  {"name": "dark accent text (paper term) on paper", "fg": "#8fd18f", "bg": "#121410", "kind": "text"},
+  {"name": "dark code-term ink on paper", "fg": "#a3a89c", "bg": "#121410", "kind": "ui"},
+  {"name": "dark body text on card", "fg": "#e8eae2", "bg": "#1b1e18", "kind": "text"},
+  {"name": "dark accent on card", "fg": "#8fd18f", "bg": "#1b1e18", "kind": "text"},
+  {"name": "dark button text on accent", "fg": "#0d1a0d", "bg": "#8fd18f", "kind": "text"},
+  {"name": "dark control border on card", "fg": "#8a8f82", "bg": "#1b1e18", "kind": "ui"}
+ ]
+}

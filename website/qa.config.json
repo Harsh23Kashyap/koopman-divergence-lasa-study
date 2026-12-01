@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-015-bench"],
+  "steps": [
+    {"name": "select shape g", "actions": [{"click": "[data-shape=g]"}], "expect": [{"text": ["#sel-name", "g"]}, {"text": ["#sel-evidence", "743.4"]}]},
+    {"name": "compare with line", "actions": [{"select": ["#compare", "line"]}], "expect": [{"text": ["#cmp-evidence", "78.8"]}]},
+    {"name": "open methods and limits", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}, {"visible": "#rm-note"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

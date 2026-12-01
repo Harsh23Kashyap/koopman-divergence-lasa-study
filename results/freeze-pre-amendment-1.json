@@ -1,0 +1,16 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-01T13:15:25+0530",
+ "files": {
+  "PROTOCOL.md": "7ddcc2ac22db3154754fe846e9ddff51090af17376d4abb0d5d80135322e0734",
+  "environment/pyproject.toml": "707df6ec6cf5e364021b5f9d81a7f93b016610ab48f7743ea3f064ff76526ce4",
+  "environment/uv.lock": "e5cf51b981738377b31ef1f0e3ce65c95cf82250e0c6d222ec8300d921929ca2",
+  "private/code/koopmotion/src/koopmotion/models/koopman_model.py": "2bd9feec04dfbd266203cad05380885dba5267951ff66494f2a3b7276d63b84f",
+  "private/code/koopmotion/src/koopmotion/models/rff.py": "c499492d4bc726c7618436cd0364e38c452af230bbe6beee39214432d55afd8e",
+  "private/code/koopmotion/src/koopmotion/training/loss.py": "2355b2008865456b64cb28626e2bc2131d132a896b8a8a72cc08293d81edfb9d",
+  "scripts/run_extension.py": "69cd6d2b47dc2c56da7857336474d6edb3a1802a2c441e85a9d6d91f1d8b47e6",
+  "scripts/run_one.py": "8dc1ead87ed58009e1979624d25d89c755c3614b561626f833f902d1733da7a3",
+  "src/koopstudy.py": "d48f38ce8d6b948934db2d1542c964713a85fc511e12e8db98ebcb0520094a7c",
+  "tests/test_koopstudy.py": "59fe9d9065372e848c34671006baafcdb8cdcf4e06381f1ec08b0b85810598b2"
+ }
+}

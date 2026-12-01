@@ -1,0 +1,69 @@
+{
+  "paper": {
+    "title": "KoopMotion: Learning Almost Divergence Free Koopman Flow Fields for Motion Planning",
+    "version": "arXiv 2509.09074v2",
+    "url": "https://arxiv.org/abs/2509.09074v2",
+    "pdf_sha256": "68f6d6121394a00026a10c1f9421bc616e07a9e908ea4094891ae875bf55abf0"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Problem Formulation",
+    "3 Methodology (3.1 to 3.6)",
+    "4.1 Offline Flow Field Analysis (goal convergence, baselines, metrics, spectral properties)",
+    "4.2 Hardware Experiments",
+    "5 Conclusion",
+    "6 Limitations",
+    "S2 KoopMotion Hyperparameters",
+    "S3 Modeling Trajectories in Higher Dimensional Spaces",
+    "S4 Sparse Training Data",
+    "S5 Additional Robot Experiments (caption only)",
+    "S6 Ablation Studies, Number of Fourier Features (Table 1)",
+    "S7 Ablation Studies, Loss Term Weighting (text and captions)"
+  ],
+  "pages_total": 15,
+  "pages_read": 12,
+  "pages_skimmed": 3,
+  "pages_skimmed_list": [10, 11, 12],
+  "figures_total": 11,
+  "figures_inspected": [
+    "Figure 3a progressions.png (image)",
+    "Figure 3b convergence_clearer.png (image)",
+    "Figure 4 left metrics_dtwd.png (image)",
+    "Figure 4 right metrics_sea.png (image)",
+    "Table 1 (LaTeX source)"
+  ],
+  "code": {
+    "repo": "https://github.com/alicekl/koopmotion",
+    "commit": "26bf433bed22ad4da08d1c507b405634e38e558f",
+    "license": "MIT",
+    "files_read": [
+      {"path": "src/koopmotion/training/loss.py", "lines": 76},
+      {"path": "src/koopmotion/models/koopman_model.py", "lines": 35},
+      {"path": "src/koopmotion/models/rff.py", "lines": 55},
+      {"path": "src/koopmotion/training/train.py", "lines": 48},
+      {"path": "src/koopmotion/evaluation/checking_trajectories.py", "lines": 80},
+      {"path": "configuration_files/lasa_angle/model_config.yaml", "lines": 52},
+      {"path": "README.md", "lines": 70},
+      {"path": "requirements.txt", "lines": 8},
+      {"path": "pyproject.toml", "lines": 20}
+    ]
+  },
+  "excluded": [
+    {"path": "pages 10 to 11", "reason": "reference list, skimmed"},
+    {"path": "page 12 (S1 eigenfunctions, Figure 6)", "reason": "not part of the reproduced DTWD and SEA result, skimmed"},
+    {"path": "Figures 1, 2, 5, 7, 8, 9, 10, 11", "reason": "captions read, images not inspected; not the reproduced result"},
+    {"path": "scripts/run_training.py, scripts/run_evaluation.py, scripts/generate_lasa_data.py", "reason": "to be read in full before running in the execution stage"},
+    {"path": "src/koopmotion/evaluation/reconstruct.py, plotter.py, datasets/data_getter.py, utils/utils.py", "reason": "outside the loss and model path read at express depth"}
+  ],
+  "open_questions": [
+    "The repository has no DTWD or SEA code; which exact DTW variant and SEA quadrilateral area formula did the authors use?",
+    "Paper S2 says 200 epochs and lr 8e-4; the shipped configs for the 4 reproduced shapes say 225 epochs and lr 5e-4. Which produced Figure 4?",
+    "loss.py takes the divergence of the propagated position K Psi(x)[:2] rather than of F_hat = propagated minus initial position; for 2D this shifts the target by 2. Intended?",
+    "loss.py squares the mean divergence over points, which lets positive and negative divergence cancel; the paper writes an L2 norm of the divergence.",
+    "Figure 4 KoopMotion SEA is about 1100 to 1540 mm^2 per shape, but Table 1 SEA averages are 148 to 175 at every nu. What explains the factor of about 8?",
+    "Baseline values are copied from Ravichandar et al. 2017 Figure 3; were the same LASA preprocessing and metric definitions used?",
+    "License of the original LASA recordings is not stated in pyLasaDataset beyond a Public Domain declaration in pyproject.toml."
+  ]
+}

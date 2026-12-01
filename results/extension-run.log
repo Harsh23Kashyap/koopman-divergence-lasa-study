@@ -1,0 +1,25 @@
+{"job": "double_bended_line-code-seed0", "returncode": 0, "timed_out": false, "seconds": 28.542}
+{"job": "double_bended_line-paper-seed0", "returncode": 0, "timed_out": false, "seconds": 28.426}
+{"job": "leaf1-code-seed0", "returncode": 0, "timed_out": false, "seconds": 27.53}
+{"job": "leaf1-paper-seed0", "returncode": 0, "timed_out": false, "seconds": 21.727}
+{"job": "leaf2-code-seed0", "returncode": 0, "timed_out": false, "seconds": 22.649}
+{"job": "leaf2-paper-seed0", "returncode": 0, "timed_out": false, "seconds": 20.169}
+{"job": "angle-code-seed0", "returncode": 0, "timed_out": false, "seconds": 18.378}
+{"job": "angle-paper-seed0", "returncode": 0, "timed_out": false, "seconds": 18.309}
+{"job": "c-code-seed0", "returncode": 0, "timed_out": false, "seconds": 16.933}
+{"job": "c-paper-seed0", "returncode": 0, "timed_out": false, "seconds": 28.147}
+{"job": "g-code-seed0", "returncode": 0, "timed_out": false, "seconds": 19.913}
+{"job": "g-paper-seed0", "returncode": 0, "timed_out": false, "seconds": 20.701}
+{"job": "heee-code-seed0", "returncode": 0, "timed_out": false, "seconds": 23.263}
+{"job": "heee-paper-seed0", "returncode": 0, "timed_out": false, "seconds": 18.316}
+{"job": "j-code-seed0", "returncode": 0, "timed_out": false, "seconds": 17.883}
+{"job": "j-paper-seed0", "returncode": 0, "timed_out": false, "seconds": 29.968}
+{"job": "j2-code-seed0", "returncode": 0, "timed_out": false, "seconds": 20.726}
+{"job": "j2-paper-seed0", "returncode": 0, "timed_out": false, "seconds": 22.78}
+{"job": "khamesh-code-seed0", "returncode": 0, "timed_out": false, "seconds": 37.232}
+{"job": "khamesh-paper-seed0", "returncode": 0, "timed_out": false, "seconds": 22.605}
+{"job": "line-code-seed0", "returncode": 0, "timed_out": false, "seconds": 18.013}
+{"job": "line-paper-seed0", "returncode": 0, "timed_out": false, "seconds": 49.583}
+{"job": "l-code-seed0", "returncode": 0, "timed_out": false, "seconds": 31.777}
+{"job": "l-paper-seed0", "returncode": 0, "timed_out": false, "seconds": 42.245}
+exit=0

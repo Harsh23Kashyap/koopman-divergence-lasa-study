@@ -1,0 +1,9 @@
+{
+ "slug": "study-015",
+ "institution": "University of Pennsylvania",
+ "area": "robot learning: learned dynamical systems for motion generation",
+ "accent": "#003c00",
+ "type_pairing": "Iowan Old Style headings and text / ui-monospace shape names and figures",
+ "archetype": "plotter sheet: question, finding and control beside one saved shape's goal ledger, then the paper half and our half, then a full-width shape bench with shape list, evidence card, compare picker, walk-through, one dumbbell chart and export, then closed disclosures",
+ "signature": "goal ledger: for one LASA shape, the two divergence terms written as two rows of mean div(F) on a fixed scale from minus 2 to 0, with whether every rollout reached the goal"
+}

@@ -1,0 +1,12 @@
+{
+ "endpoint": "mean of ln(SEA_paper / SEA_code) over shapes, 95% t interval",
+ "n_shapes": 12,
+ "failed_shapes": [],
+ "mean_d": 0.4965920131548743,
+ "sd_d": 0.39362315681811033,
+ "ci95": [
+  0.24649579108223962,
+  0.7466882352275089
+ ],
+ "target_lower_bound": 0.15,
+ "target_met": 

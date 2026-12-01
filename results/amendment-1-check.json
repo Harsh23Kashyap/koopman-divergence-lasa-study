@@ -1,0 +1,36 @@
+{
+ "label": "amendment-1 check run",
+ "where": "copy of the package under cache/study-015-amendment-1-check, environment/.venv linked to the package venv",
+ "seal_check": "PASS, amendment-1 seal, 11 files",
+ "commands": [
+  "cd toolkit && python3 -m prt heavy -- python3 ../cache/study-015-amendment-1-check/scripts/run_extension.py",
+  "environment/.venv/bin/python scripts/analyze_extension.py (in the copy, original endpoint moved aside first)"
+ ],
+ "runner": {
+  "exit_code": 0,
+  "skipped_existing": 23,
+  "produced": [
+   "leaf1-paper-seed0"
+  ],
+  "seconds": 355.814,
+  "fields_compared": 12,
+  "fields_differing": [
+   "seconds"
+  ],
+  "result_fields_match": true
+ },
+ "analysis": {
+  "exit_code": 0,
+  "fields_differing": [
+   "per_shape[1].seconds_paper (19.5 vs 345.5)",
+   "secondary.wall_seconds_total (551.7 vs 877.7)"
+  ],
+  "non_timing_fields_match": true
+ },
+ "not_rerun": [
+  "23 other cohort runs",
+  "scripts/baseline_dev.py",
+  "scripts/dev_variant.py"
+ ],
+ "result_of_record": "results/extension/ (unchanged)"
+}
