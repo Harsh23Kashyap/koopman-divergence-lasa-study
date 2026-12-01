@@ -1,6 +1,5 @@
 # Paper selection: Vijay Kumar, UPenn
 
-Checked 2026-12-01. Speed-first rule (Harsh, 1 Dec): at most 2 candidates, take the first that passes. No pre-screen file exists for this professor (tracker/eligibility has no vijay-kumar-upenn.json), so candidates came from the publication list on https://www.grasp.upenn.edu/people/vijay-kumar/. The professor did not name or offer a paper.
 
 Scanning that list, most recent items need an LLM in the loop (Safety Guardrails for LLM-Enabled Robots, SPAR, PIP-LLM), a GPU vision model (Vision Transformers for quadrotor obstacle avoidance), or hardware. KoopMotion (CoRL 2025) was the first entry with a small, CPU-sized learning problem on public data, so it was evaluated first. It passed, so no second candidate was evaluated.
 
