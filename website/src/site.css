@@ -1,4 +1,5 @@
 :root {
+  --focus-ring: var(--ink);
   --paper: #f7f6f0; --card: #ffffff; --ink: #1b1d19; --muted: #4f544b; --accent: #003c00; --on-accent: #ffffff;
   --pencil: #5e6359; --line: #6f7468; --hair: rgba(27, 29, 25, 0.1); --grid: rgba(27, 29, 25, 0.07);
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
